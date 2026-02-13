@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en" class="h-full">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Urban Harvest • Home</title>
+  </head>
+
+  <body class="min-h-full" style="background:var(--color-bg); color:var(--color-text);">
+    <!-- Header -->
+    <header style="position:sticky; top:0; z-index:50; background:var(--color-bg); border-bottom:1px solid var(--color-border);">
+      <div style="max-width:1100px; margin:0 auto; padding:14px 16px; display:flex; align-items:center; justify-content:space-between; gap:12px;">
+        <a href="/index.html" style="display:flex; align-items:center; gap:10px;">
+          <span style="display:inline-flex; width:38px; height:38px; border-radius:12px; align-items:center; justify-content:center; background:var(--color-primary); color:#fff; font-weight:800;">UH</span>
+          <strong>Urban Harvest</strong>
+        </a>
+
+        <nav class="nav-desktop" aria-label="Main navigation" style="display:none; gap:18px; align-items:center;">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="products.html">Products</a>
+          <a href="signup.html">Subscribe</a>
+          <a href="community.html">Community</a>
+          <a href="about.html">About</a>
+        </nav>
+
+        <div style="display:flex; gap:10px; align-items:center;">
+          <button id="theme-toggle" class="btn-primary" type="button">🌙/☀️</button>
+          <button id="menu-btn" class="btn-primary" type="button" aria-controls="mobile-menu" aria-expanded="false">☰</button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden" style="border-top:1px solid var(--color-border);">
+        <nav aria-label="Mobile navigation" style="max-width:1100px; margin:0 auto; padding:12px 16px; display:flex; flex-direction:column; gap:10px;">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="signup.html">Subscribe</a>
+          <a href="community.html">Community</a>
+          <a href="about.html">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <main style="max-width:1100px; margin:0 auto; padding:24px 16px 42px;">
+      <!-- Hero -->
+      <section style="position:relative; overflow:hidden; border-radius:20px;">
+
+  <!-- Hero Image -->
+  <img 
+    src="public\images\19d834a1b14f513d5f39b02085a56892.jpg"
+    alt="Sustainable eco-friendly shopping"
+    loading="lazy"
+    width="1600"
+    height="900"
+    style="
+      width:100%;
+      height:380px;
+      object-fit:cover;
+      display:block;
+    "
+  />
+
+  <!-- Dark Gradient Overlay -->
+  <div style="
+    position:absolute;
+    inset:0;
+    background:linear-gradient(to top, rgba(0,0,0,0.75), rgba(0,0,0,0.3));
+  "></div>
+
+  <!-- Content Overlay -->
+  <div style="
+    position:absolute;
+    inset:0;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+    color:white;
+  ">
+
+    <h1 style="
+      font-size:32px;
+      font-weight:800;
+      margin:0;
+      max-width:700px;
+    ">
+      Sustainable shopping made simple.
+    </h1>
+
+    <p style="margin-top:12px; opacity:0.9; max-width:600px;">
+      Discover eco-friendly products, refill smarter, and join a community building sustainable habits.
+    </p>
+
+    <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:18px;">
+      <a class="btn-primary" href="/products.html" style="text-decoration:none;">
+        Explore Products
+      </a>
+
+      <a class="btn-primary" href="/signup.html"
+         style="text-decoration:none; background:white; color:black;">
+        Subscribe & Save
+      </a>
+    </div>
+
+  </div>
+
+</section>
+
+
+      <!-- Stats -->
+      <section style="display:grid; gap:12px; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); margin-top:16px;">
+        <div class="card"><p style="opacity:.75;margin:0;">Refill orders</p><p style="font-size:28px;font-weight:800;margin:8px 0 0;">128</p></div>
+        <div class="card"><p style="opacity:.75;margin:0;">Plastic reduced</p><p style="font-size:28px;font-weight:800;margin:8px 0 0;">35kg</p></div>
+        <div class="card"><p style="opacity:.75;margin:0;">Community posts</p><p style="font-size:28px;font-weight:800;margin:8px 0 0;">64</p></div>
+      </section>
+
+      <!-- Featured categories -->
+      <section class="card" style="margin-top:16px;">
+        <h2 style="margin:0;">Shop by category</h2>
+        <p style="opacity:.9; margin-top:10px;">Pick a category to discover low-waste alternatives.</p>
+
+        <div style="display:grid; gap:12px; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); margin-top:12px;">
+          <a class="card" href="/products.html" style="text-decoration:none;">
+            <h3 style="margin:0;">Kitchen</h3>
+            <p style="opacity:.85; margin-top:8px;">Storage, wraps, produce bags and refills.</p>
+          </a>
+          <a class="card" href="/products.html" style="text-decoration:none;">
+            <h3 style="margin:0;">Personal Care</h3>
+            <p style="opacity:.85; margin-top:8px;">Plastic-free daily essentials.</p>
+          </a>
+          <a class="card" href="/products.html" style="text-decoration:none;">
+            <h3 style="margin:0;">Home</h3>
+            <p style="opacity:.85; margin-top:8px;">Cleaner choices for the whole home.</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section class="card" style="margin-top:16px;">
+        <h2 style="margin:0;">What users say</h2>
+        <div style="display:grid; gap:12px; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); margin-top:12px;">
+          <div class="card">
+            <p style="opacity:.9;margin:0;">“The refill delivery makes it easy to reduce plastic every month.”</p>
+            <p style="opacity:.7;margin-top:10px;">— Nimal, Colombo</p>
+          </div>
+          <div class="card">
+            <p style="opacity:.9;margin:0;">“I found easy recipes in the community that helped me waste less.”</p>
+            <p style="opacity:.7;margin-top:10px;">— Ayesha, Kandy</p>
+          </div>
+          <div class="card">
+            <p style="opacity:.9;margin:0;">“Simple product choices + impact tracking = motivation!”</p>
+            <p style="opacity:.7;margin-top:10px;">— Shane, Galle</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer style="border-top:1px solid var(--color-border); background:var(--color-bg);">
+      <div style="max-width:1100px; margin:0 auto; padding:18px 16px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;">
+        <p style="opacity:.8; margin:0;">© <span id="year"></span> Urban Harvest • Sri Lanka</p>
+        <div style="display:flex; gap:14px; opacity:.9;">
+          <a href="/products.html">Products</a>
+          <a href="/community.html">Community</a>
+          <a href="/about.html">About</a>
+        </div>
+      </div>
+    </footer>
+
+    <style>
+      .hidden{display:none}
+      @media (min-width: 820px){
+        .nav-desktop{display:flex!important}
+        #menu-btn{display:none!important}
+        #mobile-menu{display:none!important}
+      }
+    </style>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en" class="h-full">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Urban Harvest • Community</title>
+  </head>
+
+  <body class="min-h-full" style="background:var(--color-bg); color:var(--color-text);">
+    <header style="position:sticky; top:0; z-index:50; background:var(--color-bg); border-bottom:1px solid var(--color-border);">
+      <div style="max-width:1100px; margin:0 auto; padding:14px 16px; display:flex; align-items:center; justify-content:space-between; gap:12px;">
+        <a href="/index.html" style="display:flex; align-items:center; gap:10px;">
+          <span style="display:inline-flex; width:38px; height:38px; border-radius:12px; align-items:center; justify-content:center; background:var(--color-primary); color:#fff; font-weight:800;">UH</span>
+          <strong>Urban Harvest</strong>
+        </a>
+
+        <nav class="nav-desktop" aria-label="Main navigation" style="display:none; gap:18px; align-items:center;">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="signup.html">Subscribe</a>
+          <a href="community.html" aria-current="page">Community</a>
+          <a href="about.html">About</a>
+        </nav>
+
+        <div style="display:flex; gap:10px; align-items:center;">
+          <button id="theme-toggle" class="btn-primary" type="button">🌙/☀️</button>
+          <button id="menu-btn" class="btn-primary" type="button" aria-controls="mobile-menu" aria-expanded="false">☰</button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden" style="border-top:1px solid var(--color-border);">
+        <nav aria-label="Mobile navigation" style="max-width:1100px; margin:0 auto; padding:12px 16px; display:flex; flex-direction:column; gap:10px;">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="signup.html">Subscribe</a>
+          <a href="community.html">Community</a>
+          <a href="about.html">About</a>
+        </nav>
+      </div>
+    </header>
+
+   <section style="position:relative; overflow:hidden; border-radius:20px; margin-bottom:16px;">
+  <img
+    src="public\images\community\85cf7b4993b6519887effa15951ca46b.jpg"
+    alt="Community sustainability workshop"
+    loading="lazy"
+    width="1600"
+    height="900"
+    style="width:100%; height:320px; object-fit:cover; display:block;"
+  />
+
+  <div style="
+    position:absolute; inset:0;
+    background:linear-gradient(to top, rgba(0,0,0,0.78), rgba(0,0,0,0.25));
+  "></div>
+
+  <div style="
+    position:absolute; inset:0;
+    display:flex; flex-direction:column;
+    justify-content:center; align-items:center;
+    text-align:center; padding:20px; color:white;
+  ">
+    <h1 style="font-size:clamp(28px, 5vw, 46px); font-weight:800; margin:0; max-width:850px;">
+      Learn together. Waste less together.
+    </h1>
+    <p style="margin-top:12px; opacity:0.92; max-width:720px;">
+      Share recipes, join local events, and pick up practical sustainability tips from the community.
+    </p>
+
+    
+  </div>
+</section>
+
+      <!-- Featured posts -->
+      <section style="display:grid; gap:14px; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); margin-top:16px;">
+        <article class="card">
+          <h3 style="margin:0;">5 Low-Waste Kitchen Swaps</h3>
+          <p style="opacity:.75; margin-top:6px;">Tips • 4 min read</p>
+          <p style="opacity:.9; margin-top:10px;">Simple changes that reduce plastic and food waste.</p>
+          <button class="btn-primary" type="button" style="margin-top:12px;">Read</button>
+        </article>
+
+        <article class="card">
+          <h3 style="margin:0;">Recipe: Zero-Waste Vegetable Broth</h3>
+          <p style="opacity:.75; margin-top:6px;">Recipe • 6 min read</p>
+          <p style="opacity:.9; margin-top:10px;">Turn scraps into a flavorful broth. Easy and sustainable.</p>
+          <button class="btn-primary" type="button" style="margin-top:12px;">Read</button>
+        </article>
+
+        <article class="card">
+          <h3 style="margin:0;">How to Start Composting</h3>
+          <p style="opacity:.75; margin-top:6px;">Guide • 5 min read</p>
+          <p style="opacity:.9; margin-top:10px;">Learn the basics of composting at home with minimal effort.</p>
+          <button class="btn-primary" type="button" style="margin-top:12px;">Read</button>
+        </article>
+      </section>
+
+      <!-- Events -->
+      <section class="card" style="margin-top:16px;">
+        <h2 style="margin:0;">Upcoming community events</h2>
+       
+        <div style="display:grid; gap:12px; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); margin-top:12px;">
+          <div class="card">
+            <h3 style="margin:0;">Refill Day Pop-up</h3>
+            <p style="opacity:.8; margin-top:6px;">Colombo • Saturday 10:00 AM</p>
+            <p style="opacity:.9; margin-top:10px;">Bring containers and refill household essentials.</p>
+          </div>
+
+          <div class="card">
+            <h3 style="margin:0;">Low-Waste Cooking Session</h3>
+            <p style="opacity:.8; margin-top:6px;">Online • Wednesday 7:00 PM</p>
+            <p style="opacity:.9; margin-top:10px;">Learn 3 recipes using leftover ingredients.</p>
+          </div>
+
+          <div class="card">
+            <h3 style="margin:0;">Beginner Compost Workshop</h3>
+            <p style="opacity:.8; margin-top:6px;">Kandy • Sunday 3:00 PM</p>
+            <p style="opacity:.9; margin-top:10px;">Start composting safely and avoid common mistakes.</p>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- Accordion -->
+      <section class="card" style="margin-top:16px;" aria-label="Frequently asked questions">
+        <h2 style="margin:0;">Community FAQs</h2>
+
+        <div style="margin-top:14px; display:grid; gap:10px;">
+          <div style="border:1px solid var(--color-border); border-radius:16px; overflow:hidden;">
+            <button class="accordion-btn" type="button" aria-expanded="false"
+              style="width:100%; text-align:left; padding:12px 14px; background:transparent; border:0; cursor:pointer; font-weight:700;">
+              How do I share a recipe?
+            </button>
+            <div class="accordion-panel hidden" style="padding:0 14px 12px; opacity:.9;">
+            </div>
+          </div>
+
+          <div style="border:1px solid var(--color-border); border-radius:16px; overflow:hidden;">
+            <button class="accordion-btn" type="button" aria-expanded="false"
+              style="width:100%; text-align:left; padding:12px 14px; background:transparent; border:0; cursor:pointer; font-weight:700;">
+              What counts as “eco-friendly” advice?
+            </button>
+            <div class="accordion-panel hidden" style="padding:0 14px 12px; opacity:.9;">
+            </div>
+          </div>
+
+          <div style="border:1px solid var(--color-border); border-radius:16px; overflow:hidden;">
+            <button class="accordion-btn" type="button" aria-expanded="false"
+              style="width:100%; text-align:left; padding:12px 14px; background:transparent; border:0; cursor:pointer; font-weight:700;">
+              Is this site accessible?
+            </button>
+            <div class="accordion-panel hidden" style="padding:0 14px 12px; opacity:.9;">
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer style="border-top:1px solid var(--color-border); background:var(--color-bg);">
+      <div style="max-width:1100px; margin:0 auto; padding:18px 16px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;">
+        <p style="opacity:.8; margin:0;">© <span id="year"></span> Urban Harvest</p>
+        <div style="display:flex; gap:14px; opacity:.9;">
+          <a href="/products.html">Products</a>
+          <a href="/signup.html">Subscribe</a>
+          <a href="/about.html">About</a>
+        </div>
+      </div>
+    </footer>
+
+    <style>
+      .hidden{display:none}
+      @media (min-width: 820px){
+        .nav-desktop{display:flex!important}
+        #menu-btn{display:none!important}
+        #mobile-menu{display:none!important}
+      }
+    </style>
+
+    <script type="module" src="/src/main.js"></script>
+    <script type="module" src="/src/js/accordion.js"></script>
+  </body>
+</html>

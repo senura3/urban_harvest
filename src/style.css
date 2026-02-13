@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================
+   Theme (CSS Variables)
+   ========================= */
+:root {
+  --color-primary: #2f855a;
+  --color-secondary: #68d391;
+  --color-bg: #ffffff;
+  --color-text: #0f172a;
+  --color-card: #f8fafc;
+  --color-border: rgba(15, 23, 42, 0.12);
+}
+
+.dark {
+  --color-bg: #0b1220;
+  --color-text: #e5e7eb;
+  --color-card: #0f172a;
+  --color-border: rgba(229, 231, 235, 0.14);
+}
+
+/* Base page colors */
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+/* =========================
+   Custom components via @layer
+   (NO @apply to avoid Tailwind v4 errors)
+   ========================= */
+@layer components {
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem 1rem;     /* like py-2 px-4 */
+    border-radius: 0.75rem;   /* like rounded-xl */
+    background: var(--color-primary);
+    color: white;
+    font-weight: 600;
+    border: 0;
+    cursor: pointer;
+  }
+
+  .btn-primary:hover {
+    opacity: 0.9;
+  }
+
+  .btn-primary:focus {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+
+  .card {
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: 1.25rem;  /* like rounded-2xl */
+    padding: 1.5rem;         /* like p-6 */
+    box-shadow: 0 1px 2px rgba(0,0,0,0.08);
+  }
+
+  .input-field {
+    width: 100%;
+    margin-top: 0.25rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.75rem;
+    border: 1px solid var(--color-border);
+    background: transparent;
+    color: var(--color-text);
+  }
+
+  .input-field:focus {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+}
+@layer base {
+  html {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  }
+
+  h1 { font-size: 2.25rem; line-height: 1.2; font-weight: 800; }
+  h2 { font-size: 1.5rem; line-height: 1.25; font-weight: 700; }
+  h3 { font-size: 1.125rem; line-height: 1.3; font-weight: 700; }
+
+  a { color: inherit; }
+}
