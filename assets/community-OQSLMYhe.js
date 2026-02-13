@@ -1,0 +1,1 @@
+import"./main-C53lGIk8.js";document.querySelectorAll(".accordion-btn").forEach(e=>{e.addEventListener("click",()=>{const t=e.nextElementSibling,i=e.getAttribute("aria-expanded")==="true";e.setAttribute("aria-expanded",String(!i)),t?.classList.toggle("hidden")})});
